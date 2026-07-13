@@ -12,7 +12,7 @@
 
 - 📖Desenvolvedora em formação
 - 🔧Técnico de Desenvolvimento de Sistemas | SENAI 
-- 💻Engenharia de Software (3/8) | UMC 
+- 💻Engenharia de Software (4/8) | UMC 
 
 # 🛠️ Ferramentas
 <a href="https://skillicons.dev">
